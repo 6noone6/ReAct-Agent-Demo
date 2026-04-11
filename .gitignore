@@ -1,0 +1,21 @@
+# Environment
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Test/cache
+.pytest_cache/
+
+# IDE
+.idea/
+
+# Local runtime data
+agent_memory_db/
+agent_checkpoints.db
